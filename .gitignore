@@ -1,3 +1,14 @@
+node_modules
+
+# Output
+.output
+.netlify
+/.svelte-kit
+/build
+
+# OS
 .DS_Store
-node_modules/
+
+# Env
 .env
+.env.*
