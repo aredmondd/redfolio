@@ -1,9 +1,0 @@
-{
-	"extends": "$app/tsconfig",
-	"compilerOptions": {
-		"sourceMap": true,
-		"strict": true,
-		"types": ["node", "$app/types"]
-	},
-	"include": ["src"]
-}
