@@ -4,7 +4,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "typecheck": "bun check"
+    "typecheck": "bun check",
+    "check": "bunx prettier . --check",
+    "format": "bunx prettier . --write"
   },
   "devDependencies": {
     "@types/bun": "latest",
