@@ -4,15 +4,20 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "prepare": "bun install && simple-git-hooks",
     "typecheck": "bun check",
     "check": "bunx prettier . --check",
     "format": "bunx prettier . --write"
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "prettier": "3.10.3"
+    "prettier": "3.10.3",
+    "simple-git-hooks": "^2.14.0"
   },
   "peerDependencies": {
     "typescript": "^7"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "bun run format"
   }
 }
