@@ -4,6 +4,8 @@
   let { children }: LayoutProps = $props();
 </script>
 
-<svelte:head></svelte:head>
+<svelte:head>
+  <link href="/src/index.css" rel="stylesheet" />
+</svelte:head>
 
 {@render children()}
