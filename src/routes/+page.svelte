@@ -1,13 +1,15 @@
 <div class="flex flex-row min-h-screen justify-center items-center">
-  <div>
-    <h1 class="relative font-redaction text-green text-9xl z-50">Aiden</h1>
+  <div class="border-2 border-blue">
+    <h1 class="relative font-redaction text-green text-9xl mt-[-10px] z-50">
+      Aiden
+    </h1>
     <img
       src="/redmond.jpg"
       alt="profile"
       class="relative ml-[300px] mt-[-60px] w-48 z-0"
     />
     <h1
-      class="relative mt-[-35px] ml-[260px] font-redaction text-green text-9xl z-10"
+      class="relative mb-[-25px] mt-[-35px] ml-[260px] font-redaction text-green text-9xl z-10"
     >
       Redmond
     </h1>
