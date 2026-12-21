@@ -14,5 +14,5 @@
   font-family: Redaction;
   font-style: normal;
   font-weight: 400;
-  src: url("../static/Redaction20-Regular.woff2") format("woff2");
+  src: url("/Redaction20-Regular.woff2") format("woff2");
 }
