@@ -1,9 +1,18 @@
 @import "tailwindcss";
 
 @theme {
-  --color-forest: #3c4e34;
+  --color-green: #3c4e34;
   --color-pink: #f7b4c6;
   --color-light-green: #b5c2b7;
   --color-black: #1c1018;
   --color-blue: #094d92;
+
+  --font-redaction: "Redaction", serif;
+}
+
+@font-face {
+  font-family: Redaction;
+  font-style: normal;
+  font-weight: 400;
+  src: url("../static/Redaction20-Regular.woff2") format("woff2");
 }

@@ -1,1 +1,1 @@
-<h1 class="text-3xl">Aiden Redmond</h1>
+<h1 class="font-redaction text-green text-3xl">Aiden Redmond</h1>
