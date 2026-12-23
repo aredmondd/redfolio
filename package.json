@@ -33,6 +33,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
+    "@unpic/svelte": "^1.0.1",
     "tailwindcss": "^4.3.5"
   }
 }

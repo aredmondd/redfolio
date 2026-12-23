@@ -1,3 +1,7 @@
+<script lang="ts">
+  import { Image } from "@unpic/svelte";
+</script>
+
 <div class="flex flex-row min-h-screen justify-center items-center">
   <div class="">
     <h1
@@ -23,7 +27,7 @@
             </div>
           </div>
         </div>
-        <img
+        <Image
           src="/redmond.jpg"
           alt="profile"
           class="mt-[-60px] h-48 px-10 shrink-0"
