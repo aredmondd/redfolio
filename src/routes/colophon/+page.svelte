@@ -1,6 +1,4 @@
-<div class="p-4 flex gap-12">
-  <h1>/colophon</h1>
-
+<div class="flex gap-12">
   <div>
     <p>this website was created by aiden redmond</p>
     <p>zero artificial intelligence was used while developing this website</p>
@@ -54,8 +52,9 @@
     </p>
 
     <h2 class="mt-6">## typefaces</h2>
-    <p class="font-redaction text-7xl">Redaction 20</p>
     <p class="text-7xl font-inter">Inter</p>
+
+    <p class="font-redaction text-7xl">Redaction 20</p>
     <p>
       check them out <a
         href="https://rsms.me/inter/"
