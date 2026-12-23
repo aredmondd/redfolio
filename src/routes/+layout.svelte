@@ -11,8 +11,8 @@
 </svelte:head>
 
 {#if page.url.pathname !== "/"}
-  <div class="p-4 flex gap-12">
-    <div class="flex flex-col gap-2">
+  <div class="p-4 flex gap-16">
+    <div class="flex flex-col gap-2 text-black/50">
       <a href="/">
         <Image src="/redmond.jpg" alt="profile" class="h-12 w-12 mb-4" />
       </a>

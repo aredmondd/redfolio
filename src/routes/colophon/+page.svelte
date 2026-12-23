@@ -72,19 +72,19 @@
     <h2 class="mt-6">## colors</h2>
     <div class="flex gap-2">
       <div>
-        <div class="p-12 bg-green"></div>
+        <div class="w-24 h-24 bg-green"></div>
         <p class="text-center">#3c4e34</p>
       </div>
       <div>
-        <div class="p-12 bg-pink"></div>
+        <div class="w-24 h-24 bg-pink"></div>
         <p class="text-center">#f7b4c6</p>
       </div>
       <div>
-        <div class="p-12 border-1 border-black/25 bg-light-green"></div>
+        <div class="w-24 h-24 bg-light-green border-1 border-black/50"></div>
         <p class="text-center">#b5c2b7</p>
       </div>
       <div>
-        <div class="p-12 bg-black"></div>
+        <div class="w-24 h-24 bg-black"></div>
         <p class="text-center">#1c1018</p>
       </div>
     </div>
