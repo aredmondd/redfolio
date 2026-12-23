@@ -14,8 +14,7 @@
   <div class="p-4 flex gap-12">
     <div class="flex flex-col gap-2">
       <a href="/">
-        <h1 class="font-redaction text-6xl text-green">A</h1>
-        <Image src="/redmond.jpg" alt="profile" class="h-12 w-12 hidden" />
+        <Image src="/redmond.jpg" alt="profile" class="h-12 w-12 mb-4" />
       </a>
       <a href="/">/</a>
       <a href="/now">/now</a>
